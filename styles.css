@@ -283,6 +283,31 @@ body.photo-docked .profile-intro > p:not(.name-pronunciation) {
   font-size: 1.72rem;
 }
 
+.research-focus-list {
+  margin: 0 0 18px;
+  padding-left: 0;
+  list-style: none;
+  font-size: 1.55rem;
+  line-height: 1.6;
+}
+
+.research-focus-list li {
+  display: grid;
+  grid-template-columns: 1.45em minmax(0, 1fr);
+  gap: 0.25em;
+  align-items: start;
+  margin-bottom: 8px;
+}
+
+.research-focus-list li:last-child {
+  margin-bottom: 0;
+}
+
+.research-focus-emoji {
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  line-height: 1.55;
+}
+
 .intro-copy .vision-statement {
   margin: 22px 0 20px;
   color: #082f73;
@@ -294,6 +319,12 @@ body.photo-docked .profile-intro > p:not(.name-pronunciation) {
 
 .vision-statement span {
   color: inherit;
+}
+
+.vision-emoji {
+  display: inline-block;
+  margin-right: 0.3em;
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
 }
 
 @media (min-width: 901px) {
@@ -447,6 +478,10 @@ h2 {
 
   .intro-copy p {
     font-size: 1.2rem;
+  }
+
+  .research-focus-list {
+    font-size: 1.12rem;
   }
 
   #about > p,
